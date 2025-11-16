@@ -1,0 +1,45 @@
+
+	body {
+	background-color: lightyellow;
+	font-family: new times roman;
+	}
+h1 {
+	color: white;
+	background: pink;
+	}
+h2 {
+	background: pink;
+}
+h2 {
+	background: pink;
+}
+
+#start {
+background-color: lightyellow;
+}
+
+nav ul {
+	list-style-type: none;
+	background-color: pink;
+	padding: 20px;
+	margin: 15px;
+	overflow: hidden;
+	border-style: dotted;
+	border-color: hotpink;
+	}
+
+nav a {
+	color: grey;
+	text-decoration: none;
+	text-align: center;
+	display: block;
+	padding: 15px;
+}
+
+nav a:hover {
+	background-color: white;
+}
+
+nav li {
+	float: left;
+	}
